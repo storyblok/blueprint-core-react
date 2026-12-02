@@ -10,7 +10,7 @@
 		"preview": "vite preview"
 	},
 	"dependencies": {
-		"@storyblok/api-client": "^0.14.0",
+		"@storyblok/api-client": "^0.14.1",
 		"@storyblok/react": "^8.0.0",
 		"react": "^19.3.0",
 		"react-dom": "^19.3.0",
